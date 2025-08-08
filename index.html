@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNC SEASA - Southeast Asian Student Association</title>
+    <meta name="description" content="UNC SEASA — Southeast Asian Student Association at the University of North Carolina. Celebrating culture, building community, and fostering connections through events, workshops, and outreach.">
+    <link rel="icon" href="/favicon.ico">
+    <meta property="og:title" content="UNC SEASA - Southeast Asian Student Association">
+    <meta property="og:description" content="Celebrating culture, building community, and fostering connections at UNC.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seasa.unc.edu/">
+    <meta property="og:image" content="https://seasa.unc.edu/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UNC SEASA - Southeast Asian Student Association">
+    <meta name="twitter:description" content="Celebrating culture, building community, and fostering connections at UNC.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>UNC SEASA</h2>
+            </div>
+            <ul id="primary-navigation" class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#events" class="nav-link">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#donate" class="nav-link">Donate</a>
+                </li>
+            </ul>
+            <button class="hamburger" aria-label="Open menu" aria-controls="primary-navigation" aria-expanded="false" title="Open menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main id="main">
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to UNC SEASA</h1>
+            <p>Southeast Asian Student Association at the University of North Carolina</p>
+            <p>Celebrating culture, building community, and fostering connections</p>
+            <div class="hero-buttons">
+                <a href="#events" class="btn btn-primary">View Events</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <i class="fas fa-users"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About SEASA</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>The Southeast Asian Student Association (SEASA) at UNC is dedicated to promoting awareness and understanding of Southeast Asian cultures, fostering a supportive community for Southeast Asian students, and celebrating the rich diversity of our heritage.</p>
+                    <p>We host cultural events, educational programs, and social gatherings throughout the academic year to bring together students from all backgrounds who share an interest in Southeast Asian culture and community.</p>
+                    <div class="mission-vision">
+                        <div class="mission">
+                            <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
+                            <p>To create an inclusive environment that celebrates Southeast Asian cultures and provides support for Southeast Asian students at UNC.</p>
+                        </div>
+                        <div class="vision">
+                            <h3><i class="fas fa-eye"></i> Our Vision</h3>
+                            <p>A vibrant community where Southeast Asian students feel empowered, connected, and proud of their cultural heritage.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <h2>Upcoming Events</h2>
+            <div class="calendar-container">
+                <div class="calendar-header">
+                    <button id="prevMonth" class="calendar-nav" title="Previous Month" aria-label="Go to previous month"><i class="fas fa-chevron-left"></i></button>
+                    <h3 id="currentMonth" aria-live="polite">December 2024</h3>
+                    <button id="nextMonth" class="calendar-nav" title="Next Month" aria-label="Go to next month"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="calendar-grid">
+                    <div class="calendar-days">
+                        <div>Sun</div>
+                        <div>Mon</div>
+                        <div>Tue</div>
+                        <div>Wed</div>
+                        <div>Thu</div>
+                        <div>Fri</div>
+                        <div>Sat</div>
+                    </div>
+                    <div id="calendarDates" class="calendar-dates"></div>
+                </div>
+            </div>
+            <div class="upcoming-events">
+                <h3>Featured Events</h3>
+                <div class="events-grid">
+                    <div class="event-card">
+                        <div class="event-date">
+                            <span class="day">15</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="event-details">
+                            <h4>SEASA Cultural Night</h4>
+                            <p class="event-time"><i class="fas fa-clock"></i> 7:00 PM - 10:00 PM</p>
+                            <p class="event-location"><i class="fas fa-map-marker-alt"></i> Student Union Great Hall</p>
+                            <p>Join us for an evening of traditional performances, food, and cultural celebration!</p>
+                            <div class="event-actions"></div>
+                        </div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">
+                            <span class="day">20</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="event-details">
+                            <h4>Holiday Potluck</h4>
+                            <p class="event-time"><i class="fas fa-clock"></i> 6:00 PM - 9:00 PM</p>
+                            <p class="event-location"><i class="fas fa-map-marker-alt"></i> SEASA Lounge</p>
+                            <p>Share your favorite holiday dishes and celebrate the season together!</p>
+                            <div class="event-actions"></div>
+                        </div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">
+                            <span class="day">28</span>
+                            <span class="month">Dec</span>
+                        </div>
+                        <div class="event-details">
+                            <h4>New Year's Gathering</h4>
+                            <p class="event-time"><i class="fas fa-clock"></i> 8:00 PM - 12:00 AM</p>
+                            <p class="event-location"><i class="fas fa-map-marker-alt"></i> Campus Center</p>
+                            <p>Ring in the new year with SEASA friends and family!</p>
+                            <div class="event-actions"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Event Gallery</h2>
+            <p class="section-subtitle">Relive the memories from our past events</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Fall Festival 2024</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Cultural Workshop</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Spring Celebration</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Community Dinner</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Dance Performance</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Leadership Retreat</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="donate">
+        <div class="container">
+            <h2>Support SEASA</h2>
+            <p class="section-subtitle">Your donation helps us continue our mission of celebrating Southeast Asian culture and supporting our community</p>
+            <div class="donate-content">
+                <div class="donate-info">
+                    <h3>Why Donate?</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Support cultural events and programs</li>
+                        <li><i class="fas fa-check"></i> Provide scholarships for students</li>
+                        <li><i class="fas fa-check"></i> Fund community outreach initiatives</li>
+                        <li><i class="fas fa-check"></i> Maintain our cultural resources</li>
+                    </ul>
+                    <div class="donation-levels">
+                        <h4>Donation Levels</h4>
+                        <div class="level-cards">
+                            <div class="level-card">
+                                <h5>$25</h5>
+                                <p>Friend of SEASA</p>
+                            </div>
+                            <div class="level-card">
+                                <h5>$50</h5>
+                                <p>Cultural Supporter</p>
+                            </div>
+                            <div class="level-card">
+                                <h5>$100</h5>
+                                <p>Community Champion</p>
+                            </div>
+                            <div class="level-card">
+                                <h5>$250+</h5>
+                                <p>Legacy Donor</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="donate-form">
+                    <form id="donationForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="amount">Donation Amount ($)</label>
+                            <input type="number" id="amount" name="amount" min="1" step="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (Optional)</label>
+                            <textarea id="message" name="message" rows="3"></textarea>
+                        </div>
+                        <a href="https://give.unc.edu/" target="_blank" rel="noopener" class="btn btn-primary btn-large" aria-label="Give via UNC Giving (opens in a new tab)">
+                            <i class="fas fa-heart"></i> Give via UNC Giving
+                        </a>
+                        <button type="submit" class="btn btn-outline btn-large" title="Send pledge information to SEASA">
+                            Send Pledge
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>UNC SEASA</h3>
+                    <p>Southeast Asian Student Association</p>
+                    <p>University of North Carolina</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> seasa@unc.edu</p>
+                    <p><i class="fas fa-phone"></i> (919) 555-0123</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 UNC SEASA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html> 
